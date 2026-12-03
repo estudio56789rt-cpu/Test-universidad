@@ -19,16 +19,20 @@ background-image: url("../image/BatallaCarabobo02.webp");
 img#logo {
     width: 250px;
     height: 350px;
-    left: 800px;
+    left: 900px;
     
     position: absolute;
 }
 
-h1 {
+h1 { 
+    border-radius: 20px;
+    position: relative;
     text-align: center;
     font-size: 50px;
     color: #000000;
-    background-color: #b2ffff;
+    background-color:#48bfff;
+    width: 400px;
+    right: -570px;
 }
 
 .caja_1 {
@@ -60,7 +64,7 @@ h1 {
     width: 200px;
     height: auto;
     color: #000000;
-    background-color: #b2ffff;
+    background-color: #48bfff;
     
 }
 .pantalla {
@@ -73,4 +77,5 @@ h1 {
     padding: 10px;
     font-size: 24px;
     box-sizing: border-box;
+    overflow-x: auto;
 }
